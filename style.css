@@ -1,0 +1,119 @@
+#parent{
+    position: absolute;
+    background-color: rgb(249, 249, 248);
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+}
+#child{
+    position: absolute;
+    background-image: url(images/bluralert.avif);
+    height: 100%;
+    width: 50%;
+    top: 0;
+    left: 0;
+    background-size: cover;
+}
+.one{
+    position: absolute;
+    height: 85%;
+    margin-top: 14.1%;
+
+}
+.two{
+    position: absolute;
+    margin-top: 8%;
+    margin-left: 60%;
+    height: 63px;
+}
+.three{
+    position: absolute;
+    margin-top: 16%;
+    margin-left: 60%;
+    color: grey;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.four{
+    position: absolute;
+    margin-left: 60%;
+    margin-top: 18%;
+    width: 27%;
+    padding: 5px;
+    background-color: rgb(232, 238, 241);
+    outline: none;
+    border-top: 5px;
+    border-left: 0;
+    border-right: 0;
+    border-color: rgb(190, 190, 190);
+}
+.five{
+    position: absolute;
+    margin-top: 22%;
+    margin-left: 60%;
+    color: grey;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.six{
+  position: absolute;
+    margin-left: 60%;
+    margin-top: 25%;
+    width: 27%;
+    padding: 5px;
+    background-color: rgb(232, 238, 241);
+    outline: none;
+    border-top: 5px;
+    border-left: 0;
+    border-right: 0;
+    border-color: rgb(190, 190, 190);
+}
+.seven{
+    position: absolute;
+    margin-left: 60%;
+    margin-top: 18.5%;
+    width: 15px;
+
+}
+.eight{
+    position: absolute;
+    margin-left: 60%;
+    margin-top: 25.5%;
+    width: 19px;
+}
+.nine{
+    position: absolute;
+    margin-top: 29% ;
+    margin-left: 60%;
+    font-size: 13px;
+    text-decoration: none;
+    color: rgb(244, 8, 8);;
+}
+.ten{
+    position: absolute;
+    margin-left: 60%;
+    margin-top: 32%;
+    width: 27%;
+    padding: 7px;
+    background-color: rgb(218, 7, 7);
+    color: white;
+    border-style: none;
+}
+.eleven{
+    position: absolute;
+    margin-top: 36%;
+    margin-left: 60%;
+    color: rgb(244, 8, 8);
+    font-size: 13px;
+}
+.twelve{
+    position: absolute;
+    margin-left: 60%;
+    margin-top: 39%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+.elect{
+    text-decoration: none;
+    color: red;
+}
